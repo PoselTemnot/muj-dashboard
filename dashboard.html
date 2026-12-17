@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MůjKit – Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <div class="navbar-wrap">
+        <header class="navbar">
+          <a href="index.html" class="brand">
+            <span class="brand-icon">MK</span>
+            MůjKit
+          </a>
+          <nav class="nav-links">
+            <a href="dashboard.html" class="active">Přehled</a>
+            <a href="#moduly">Moduly</a>
+            <a href="index.html">Úvodní web</a>
+          </nav>
+        </header>
+      </div>
+
+      <div class="dash-eyebrow">● DASHBOARD</div>
+      <h1 class="dash-title serif">Ahoj, <em>hráči</em></h1>
+      <p class="dash-sub">Tvé rozšíření, stav modulů a rychlé odkazy na jednom místě.</p>
+
+      <section class="account-banner">
+        <div class="account-top">
+          <div class="account-user">
+            <div class="avatar serif"><em>P</em></div>
+            <div>
+              <div style="font-size: 11px; letter-spacing: 0.08em; opacity: 0.75;">HERNÍ ÚČET</div>
+              <div class="serif" style="font-size: 20px;">PoselTemnot</div>
+              <div style="font-size: 13px; opacity: 0.8;">Česko · cs</div>
+            </div>
+          </div>
+          <a href="#moduly" class="btn btn-accent">Stáhnout rozšíření</a>
+        </div>
+        <div class="account-meta">
+          <div>
+            <span style="opacity: 0.7;">PŘEDPLATNÉ</span>
+            <strong class="serif" style="margin-left: 8px;">PREMIUM</strong>
+            <span class="status-pill">● AKTIVNÍ · TESTOVACÍ</span>
+          </div>
+          <a href="#" class="btn btn-light">Spravovat nastavení</a>
+        </div>
+      </section>
+
+      <section class="cards-grid" id="moduly">
+        <div class="card">
+          <div class="card-head">
+            <span class="card-label">Licence</span>
+            <a href="#" class="btn btn-light">Detail</a>
+          </div>
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <div>
+              <div style="font-weight: 700;">PoselTemnot</div>
+              <div style="font-size: 13px; color: var(--muted);">Česko · cs</div>
+            </div>
+            <span class="active-dot">● Aktivní</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <span class="card-label">Mince</span>
+            <a href="#" class="btn btn-light">Peněženka</a>
+          </div>
+          <div class="serif" style="font-size: 30px;">0 <span style="font-size: 14px; font-family: system-ui; color: var(--muted);">mincí</span></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <span class="card-label">Objednávky z obchodu</span>
+            <a href="#" class="btn btn-light">Zobrazit vše</a>
+          </div>
+          <div class="card-empty">
+            <span>Zatím tu nejsou žádné položky.</span>
+            <a href="#" class="btn btn-light">Do obchodu</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <span class="card-label">Tikety podpory</span>
+            <a href="#" class="btn btn-light">Otevřít tiket</a>
+          </div>
+          <div class="card-empty">
+            <span>Nemáš žádné tikety.</span>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

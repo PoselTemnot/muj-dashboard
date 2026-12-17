@@ -1,0 +1,364 @@
+:root {
+  --bg: #f3e6c6;
+  --card: #f8eed3;
+  --dark: #331d05;
+  --dark-soft: #4a2d0d;
+  --border: #d8c394;
+  --accent: #a66a24;
+  --accent-hover: #8f581c;
+  --text: #2b1a07;
+  --muted: #705532;
+  --green: #4e7a27;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.serif {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.page {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 20px 24px 60px;
+}
+
+/* Horní plovoucí lišta */
+.navbar-wrap {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 44px;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: var(--dark);
+  color: #f6ead0;
+  padding: 10px 18px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(43, 26, 7, 0.18);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  color: #fff4d9;
+  text-decoration: none;
+  margin-right: 8px;
+}
+
+.brand-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  background: #c78b36;
+  color: var(--dark);
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.nav-links {
+  display: flex;
+  gap: 16px;
+}
+
+.nav-links a {
+  color: #e8d5ae;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Tlačítka */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: 0.15s;
+}
+
+.btn-accent {
+  background: var(--accent);
+  color: #fff8ea;
+}
+
+.btn-accent:hover {
+  background: var(--accent-hover);
+}
+
+.btn-light {
+  background: #fff7e4;
+  color: var(--dark);
+  border-color: var(--border);
+}
+
+.btn-outline-dark {
+  background: transparent;
+  color: #f6ead0;
+  border-color: #6b4c28;
+}
+
+/* Úvodní stránka (Hero) */
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 36px;
+  align-items: center;
+  margin-bottom: 48px;
+}
+
+.pill-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #fbf3df;
+  border: 1px solid var(--border);
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.pill-tag {
+  background: var(--dark);
+  color: #fff3d6;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.hero-eyebrow {
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.hero h1 {
+  font-size: 56px;
+  line-height: 1.05;
+  font-weight: 400;
+  margin: 0 0 18px;
+}
+
+.hero h1 em {
+  font-style: italic;
+}
+
+.hero p {
+  color: var(--muted);
+  max-width: 440px;
+  margin: 0 0 24px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.preview-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 14px 30px rgba(43, 26, 7, 0.12);
+}
+
+.preview-card-title {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.preview-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 12px;
+  background: #fbf4e2;
+  border: 1px solid #e2cfa4;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+/* Statistiky dole na landing page */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+  border-top: 1px solid var(--border);
+  padding-top: 26px;
+}
+
+.stat-value {
+  font-size: 28px;
+  margin-bottom: 4px;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Dashboard */
+.dash-eyebrow {
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.dash-title {
+  font-size: 38px;
+  font-weight: 400;
+  margin: 0 0 4px;
+}
+
+.dash-sub {
+  color: var(--muted);
+  margin: 0 0 24px;
+}
+
+.account-banner {
+  background: var(--dark);
+  color: #f6ead0;
+  border-radius: 14px;
+  padding: 22px 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 24px rgba(43, 26, 7, 0.16);
+}
+
+.account-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(255, 240, 200, 0.12);
+}
+
+.account-user {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: #c7a66d;
+  color: var(--dark);
+  display: grid;
+  place-items: center;
+  font-size: 20px;
+}
+
+.account-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 14px;
+  font-size: 13px;
+}
+
+.status-pill {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  font-size: 11px;
+  font-weight: 700;
+  margin-left: 8px;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px 20px;
+}
+
+.card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.card-label {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.card-empty {
+  border: 1px dashed var(--border);
+  border-radius: 8px;
+  padding: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.active-dot {
+  color: var(--green);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+@media (max-width: 860px) {
+  .hero,
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .hero h1 {
+    font-size: 40px;
+  }
+}
